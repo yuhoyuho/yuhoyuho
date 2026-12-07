@@ -86,6 +86,14 @@
 
 ---
 
+## 🧩 Algorithm
+
+<a href="https://solved.ac/profile/leeyuho123">
+  <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=leeyuho123" alt="solved.ac profile for leeyuho123" />
+</a>
+
+---
+
 ## 💡 What I Care About
 
 - 현상보다 데이터 흐름과 실행 과정을 따라 원인을 찾습니다.
